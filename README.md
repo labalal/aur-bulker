@@ -2,8 +2,13 @@
 
 AUR **source** PKGBUILD for [Bulker](https://github.com/labalal/Bulker)
 (`bulker-rs` binary), v1.0.0. This GitHub repo is the canonical
-packaging source; `aur.archlinux.org/bulker` is the publish target
-(pending the maintainer's AUR account SSH key).
+packaging source; `aur.archlinux.org/bulker` is the publish target.
+It is not published yet because AUR new-account registration is
+**temporarily paused (HTTP 503)** while Arch deals with a wave of
+automated/malicious account creation — there is no manual queue.
+Reopening will be announced on aur-general / the Arch news feed.
+Everything else (SSH key pinned, `.SRCINFO` generated) is ready to
+push within minutes once registration reopens.
 
 ## Install (Arch-based distros)
 
@@ -25,8 +30,9 @@ automatically. Apple Music support additionally needs gamdl:
 ## Maintainer: publish/update on the AUR
 
 ```bash
-# one-time: create an account at aur.archlinux.org and register an
-# SSH public key (e.g. ~/.ssh/id_ed25519.pub) in its settings, then:
+# one-time (once AUR registration reopens): create an account at
+# aur.archlinux.org and register an SSH public key
+# (e.g. ~/.ssh/id_ed25519.pub) in its settings, then:
 git clone git@github.com:labalal/aur-bulker.git && cd aur-bulker
 makepkg --printsrcinfo > .SRCINFO
 git remote add aur ssh://aur@aur.archlinux.org/bulker.git
